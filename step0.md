@@ -1,5 +1,7 @@
 ## step0. 我可以用用户名和密码进行登录
 
+> 此步骤代码在 https://github.com/qcourse/node-project-9/tree/e3b5a6fb501c9419634e16a897b8f8b515e96cc2 可见
+
 这一步中，我们使用简单的 http basic auth 进行登录验证。
 
 `config.js` 中，我们定义了两个用户，分别是 
