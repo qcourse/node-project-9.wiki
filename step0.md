@@ -14,3 +14,5 @@
 
 
 输入正确用户名密码即可登录成功。
+
+![image](https://cloud.githubusercontent.com/assets/1147375/16727676/c543bdb6-4794-11e6-8f89-983cd40181d1.png)
