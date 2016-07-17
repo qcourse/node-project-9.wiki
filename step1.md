@@ -8,7 +8,7 @@
 
 ![image](https://cloud.githubusercontent.com/assets/1147375/16900275/bbde63b2-4c52-11e6-8ff3-9eaf923ff5bc.png)
 
-后台代码 readme.md 中，
+后台代码 app.js 中，
 
 ![image](https://cloud.githubusercontent.com/assets/1147375/16900289/49202fda-4c53-11e6-8831-3eb17f1b6a85.png)
 
